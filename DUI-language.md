@@ -47,8 +47,27 @@ container main {
     }
 }
 
-container productList {
+list productList {
+    context: Product*
+    layout: Grid
+    children {
+        product
+    }    
+}
 
+container product {
+    context: Product
+    children {
+        image(context.productImage)
+        text(context.productName)
+        text(context.productUnit)
+        text(context.price)
+        button(
+            action: context.addToCart,
+            enabled: #(hovered),
+            label: #(if context.inCart "In cart: {context.quantityInCart}" "Add")
+        )
+    }
 }
 
 container productCartSummary {
