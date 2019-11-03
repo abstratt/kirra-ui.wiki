@@ -4,6 +4,8 @@ Notes for a future **D**eclarative **U**ser-**I**nterface language
 
 ### Element
 
+Everything on a UI is an element.
+
 ### Container
 
 An element that can contain other elements.
