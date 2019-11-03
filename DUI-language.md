@@ -1,4 +1,4 @@
-Notes for a future *D*eclarative *U*ser-*i*nterface language
+Notes for a future **D**eclarative **U**ser-**i**nterface language
 
 ## Basic elements
 
