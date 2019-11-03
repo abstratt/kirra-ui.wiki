@@ -65,7 +65,10 @@ container product {
         button(
             action: context.addToCart,
             enabled: #(hovered),
-            label: #(if context.inCart "In cart: {context.quantityInCart}" "Add")
+            label: #(
+               case context.inCart "In cart: {context.quantityInCart}" 
+               else "Add"
+            )
         )
     }
 }
